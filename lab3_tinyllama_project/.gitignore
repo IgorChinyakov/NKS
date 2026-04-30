@@ -1,0 +1,35 @@
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Model weights
+*.bin
+*.safetensors
+
+# Keep model configs and tokenizer files if they are stored locally
+!config.json
+!generation_config.json
+!tokenizer.json
+!tokenizer_config.json
+!special_tokens_map.json
